@@ -1,0 +1,3 @@
+C:/Users/HP/Desktop/self_goals/CPP/PathfindingVisualizer/build/CMakeFiles/PathfindingVisualizer.dir
+C:/Users/HP/Desktop/self_goals/CPP/PathfindingVisualizer/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/HP/Desktop/self_goals/CPP/PathfindingVisualizer/build/CMakeFiles/ZERO_CHECK.dir

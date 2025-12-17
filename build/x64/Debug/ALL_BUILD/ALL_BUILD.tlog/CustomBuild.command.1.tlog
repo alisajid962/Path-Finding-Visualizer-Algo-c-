@@ -1,0 +1,10 @@
+^C:\USERS\HP\DESKTOP\SELF_GOALS\CPP\PATHFINDINGVISUALIZER\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/HP/Desktop/self_goals/CPP/PathfindingVisualizer -BC:/Users/HP/Desktop/self_goals/CPP/PathfindingVisualizer/build --check-stamp-file C:/Users/HP/Desktop/self_goals/CPP/PathfindingVisualizer/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
